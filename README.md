@@ -14,3 +14,8 @@ How to Run UwU-fier?
 1. Download uwufier.py from this repository.
 2. Open your terminal or command prompt in the folder where you saved the file.
 3. Run the script!
+
+
+Language compatibility notice: This application is primarily intended for languages using the Latin alphabet, particularly those containing the letters L and R.
+
+Other writing systems have not been tested. I am not responsible for any unexpected UwU-related issues.
